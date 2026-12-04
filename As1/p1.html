@@ -1,0 +1,88 @@
+<!-- Task: Build a personal profile webpage.
+
+Requirements:
+1. Use HTML document structure (doctype, html, head, body).
+2. Add title, meta tags and headings (h1 to h6).
+3. Add paragraphs with br and hr.
+4. Use bold, strong, italic, emphasis, underline, deleted, inserted, marked, small and subscript/superscript tags.
+5. Add an image with appropriate alt text.
+6. Add hyperlinks, including:
+   - Open in same tab.
+   - Open in new tab.
+   - Email link.
+   - Telephone link.
+7. Add ordered, unordered and description lists.
+8. Add an external CSS file. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="p1.css">
+    <title>Rohan | Personal Information</title>
+</head>
+<body>
+  <div class="container">
+    <!-- Navigation -->
+    <nav class="navbar">
+       <h2> My Profile</h2>
+        <ul>
+            <li><a href="p1.html">Home</a></li>
+            <li><a href="p2.html">About</a></li>
+            <li><a href="p3.html">Contact</a></li>
+            <li><a href="p4.html">Portfolio</a></li>
+        </ul>
+    </nav>
+    <!-- main Section -->
+    <main>
+        <Section Class="hero" id="home">
+            <div class="hero-content">
+                <h1> Hello , I'm Rohan</h1>
+                <h2> A Passionate Web Developer</h2>
+                <p>Welcome 
+                    <br>
+                    here! I'm Rohan, a dedicated web developer with a passion for creating dynamic and user-friendly websites. With a strong foundation in HTML, CSS, and JavaScript, I strive to build engaging digital experiences that leave a lasting impression. My journey in web development has been fueled by curiosity and a desire to continuously learn and grow in this ever-evolving field.
+                </p>
+                <a href="#contact" class="btn">Contact Me</a>
+
+            </div>
+            <div class="hero-image">
+                <img src="images/rohan.jpg" alt="Rohan's Profile Picture">
+            </div>
+        </Section>
+        <hr>
+
+        <!-- About Me Section -->
+
+        <section class="about" id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a web developer with a strong background in front-end technologies. I have experience in building responsive and interactive websites that cater to the needs of users. My skills include:
+            </p>
+            <ul>
+                <li><strong>HTML5:</strong> Creating semantic and accessible web pages.</li>
+                <li><strong>CSS3:</strong> Styling and designing visually appealing layouts.</li>
+                <li><strong>JavaScript:</strong> Adding interactivity and dynamic content.</li>
+                <li><strong>React:</strong> Building modern web applications with reusable components.</li>
+            </ul>
+            <p>
+                In addition to my technical skills, I am a strong communicator and a team player. I enjoy collaborating with others to bring ideas to life and solve complex problems.
+            </p>
+        </section>
+    </main>
+        <hr>
+        <!-- footer -->
+         <footer>
+            <p>
+            &copy; 2026 Rohan. All rights reserved. | 
+            <a href="mailto:rohan@example.com">Email Me</a>
+         </p>
+         </footer>
+         </div>
+
+       
+             
+</body>
+</html>
